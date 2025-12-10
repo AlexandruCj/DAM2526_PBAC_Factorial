@@ -5,8 +5,9 @@ import java.util.Scanner;
 public class Factorial {
 
 	public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
+		
+		pedirNumero();
+		
         System.out.print("Introduce un número entero mayor o igual que 0: ");
         int num = sc.nextInt();
 
@@ -16,6 +17,7 @@ public class Factorial {
             System.out.println("Has introducido el número: " + num);
         }
 
+        System.out.println("RESULTADO - En versiones posteriores se calculará el factorial del número " + num);
         sc.close();
 	}
 	private static Scanner sc = new Scanner(System.in);
